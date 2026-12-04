@@ -1,6 +1,5 @@
 class Solution {
     public String removeOuterParentheses(String s) {
-
         StringBuilder newS = new StringBuilder();
         int depth = 0;
 
@@ -17,6 +16,5 @@ class Solution {
         }
 
         return newS.toString();
-
     }
 }
