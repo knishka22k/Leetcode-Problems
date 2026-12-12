@@ -400,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
 | [0507-perfect-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/knishka22k/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/knishka22k/Leetcode-Problems/tree/master/0836-rectangle-overlap) |
@@ -534,11 +535,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/2396-strictly-palindromic-number) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/1025-divisor-game) |
 ## Memoization
@@ -648,6 +651,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0877-stone-game) |
 ## Zero-Sum Game
 |  |
@@ -663,4 +667,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/knishka22k/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
