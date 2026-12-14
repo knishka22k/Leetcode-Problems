@@ -400,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
 | [0507-perfect-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0507-perfect-number) |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/knishka22k/Leetcode-Problems/tree/master/2413-smallest-even-multiple) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/knishka22k/Leetcode-Problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -511,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/knishka22k/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
+| [0258-add-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0258-add-digits) |
 | [1260-shift-2d-grid](https://github.com/knishka22k/Leetcode-Problems/tree/master/1260-shift-2d-grid) |
 | [1688-count-of-matches-in-tournament](https://github.com/knishka22k/Leetcode-Problems/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/knishka22k/Leetcode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
