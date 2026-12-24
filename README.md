@@ -415,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/knishka22k/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/knishka22k/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/knishka22k/Leetcode-Problems/tree/master/0836-rectangle-overlap) |
@@ -556,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/knishka22k/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/2396-strictly-palindromic-number) |
 ## Game Theory
