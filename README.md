@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/knishka22k/Leetcode-Problems/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/knishka22k/Leetcode-Problems/tree/master/0042-trapping-rain-water) |
+| [0051-n-queens](https://github.com/knishka22k/Leetcode-Problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/knishka22k/Leetcode-Problems/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/knishka22k/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0073-set-matrix-zeroes) |
@@ -622,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/knishka22k/Leetcode-Problems/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/knishka22k/Leetcode-Problems/tree/master/0051-n-queens) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -709,4 +711,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/knishka22k/Leetcode-Problems/tree/master/0292-nim-game) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/knishka22k/Leetcode-Problems/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
