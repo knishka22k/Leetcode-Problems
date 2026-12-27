@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/knishka22k/Leetcode-Problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/knishka22k/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0402-remove-k-digits) |
+| [0541-reverse-string-ii](https://github.com/knishka22k/Leetcode-Problems/tree/master/0541-reverse-string-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/knishka22k/Leetcode-Problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0709-to-lower-case](https://github.com/knishka22k/Leetcode-Problems/tree/master/0709-to-lower-case) |
 | [0856-score-of-parentheses](https://github.com/knishka22k/Leetcode-Problems/tree/master/0856-score-of-parentheses) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/knishka22k/Leetcode-Problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/knishka22k/Leetcode-Problems/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/knishka22k/Leetcode-Problems/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/knishka22k/Leetcode-Problems/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/knishka22k/Leetcode-Problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
