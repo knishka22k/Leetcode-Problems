@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/knishka22k/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/knishka22k/Leetcode-Problems/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/knishka22k/Leetcode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0036-valid-sudoku](https://github.com/knishka22k/Leetcode-Problems/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/knishka22k/Leetcode-Problems/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/knishka22k/Leetcode-Problems/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/knishka22k/Leetcode-Problems/tree/master/0051-n-queens) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/knishka22k/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/knishka22k/Leetcode-Problems/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/knishka22k/Leetcode-Problems/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/knishka22k/Leetcode-Problems/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/knishka22k/Leetcode-Problems/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0142-linked-list-cycle-ii](https://github.com/knishka22k/Leetcode-Problems/tree/master/0142-linked-list-cycle-ii) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/knishka22k/Leetcode-Problems/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/knishka22k/Leetcode-Problems/tree/master/0037-sudoku-solver) |
 | [0059-spiral-matrix-ii](https://github.com/knishka22k/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/knishka22k/Leetcode-Problems/tree/master/0073-set-matrix-zeroes) |
