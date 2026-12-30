@@ -1,23 +1,26 @@
 class Solution {
     public boolean isValid(String s) {
-        Stack<Character> stack = new Stack<>();
+        Stack<Character> str = new Stack<>();
 
-        for (char c : s.toCharArray()) {
-            if (c == '(' || c == '{' || c == '[') {
-                stack.push(c);
-            } else {
-                if (stack.isEmpty()) return false;
-
-                char top = stack.pop();
-
-                if ((c == ')' && top != '(') ||
-                    (c == '}' && top != '{') ||
-                    (c == ']' && top != '[')) {
+        for(int i=0; i<s.length(); i++){
+            char ch = s.charAt(i);
+            if(ch == '(' || ch == '{' || ch == '['){
+                str.push(ch);
+            }else{
+                if(str.isEmpty()){
+                    return false;
+                }
+                if((str.peek() == '(' && ch == ')') || (str.peek() == '{' && ch == '}') || (str.peek() == '[' && ch == ']')){
+                    str.pop();
+                }else{
                     return false;
                 }
             }
         }
-
-        return stack.isEmpty();
+        if(str.isEmpty()){
+            return true;
+        } else {
+            return false;
+        }
     }
 }
