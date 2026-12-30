@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/knishka22k/Leetcode-Problems/tree/master/0496-next-greater-element-i) |
 | [0856-score-of-parentheses](https://github.com/knishka22k/Leetcode-Problems/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/knishka22k/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/knishka22k/Leetcode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/knishka22k/Leetcode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/knishka22k/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/knishka22k/Leetcode-Problems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/knishka22k/Leetcode-Problems/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/knishka22k/Leetcode-Problems/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/knishka22k/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/knishka22k/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1472-design-browser-history](https://github.com/knishka22k/Leetcode-Problems/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/knishka22k/Leetcode-Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/knishka22k/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/knishka22k/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1472-design-browser-history](https://github.com/knishka22k/Leetcode-Problems/tree/master/1472-design-browser-history) |
 ## Binary Search
@@ -712,6 +715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/knishka22k/Leetcode-Problems/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/knishka22k/Leetcode-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/knishka22k/Leetcode-Problems/tree/master/0496-next-greater-element-i) |
+| [0901-online-stock-span](https://github.com/knishka22k/Leetcode-Problems/tree/master/0901-online-stock-span) |
 ## Minimax
 |  |
 | ------- |
